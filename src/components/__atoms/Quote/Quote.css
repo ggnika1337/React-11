@@ -1,0 +1,39 @@
+.long {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  vertical-align: bottom;
+  max-width: 540px;
+  width: 100%;
+}
+
+.short {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  vertical-align: bottom;
+}
+
+.container {
+  gap: 13px;
+  display: flex;
+  flex-direction: column;
+  color: rgb(201, 201, 201);
+}
+
+img {
+  width: 16px;
+  height: 16px;
+  opacity: 0.7;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+img:hover {
+  opacity: 1;
+}
+
+.text-refresh {
+  display: flex;
+}
