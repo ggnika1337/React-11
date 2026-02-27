@@ -1,7 +1,7 @@
 import React, { use, useEffect, useState } from "react";
 import "./Page.css";
 import NightTime from "../../../assets/Images/NightTime.png";
-import Quote from "../../__atoms/quote/Quote";
+import Quote from "../../__atoms/Quote/Quote.jsx";
 import Moon from "../../../assets/Images/Moon.svg";
 import Sun from "../../../assets/Images/Sun.svg";
 import Time from "../../__molecules/Time/Time";
