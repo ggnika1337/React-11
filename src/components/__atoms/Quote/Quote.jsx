@@ -12,7 +12,7 @@ function Quote() {
             especially, is a science of itself, and has its own abstract truth
             and value.”
           </span>
-          <img src={Refresh} alt="" />
+          <img className="refresh" src={Refresh} alt="" />
         </div>
         <h1 className="short">Ada Lovelace</h1>
       </div>
